@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Настройки — Электронный журнал</title>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <script src="js/icons.js" defer></script>
+    <script src="js/mock.js" defer></script>
+    <script src="js/shell.js" defer></script>
+    <script src="js/settings.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <div class="phone">
+        <header class="header" id="header"></header>
+        <main class="settings">
+          <div class="user-card" id="userCard"></div>
+
+          <div>
+            <div class="group__title">Внешний вид</div>
+            <div class="group__body">
+              <div class="theme-block">
+                <div class="theme-block__title">Тема оформления</div>
+                <div class="theme-switch" id="themeSwitch"></div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="group__title">О приложении</div>
+            <div class="group__body" id="aboutGroup"></div>
+          </div>
+
+          <button class="btn-ghost btn-ghost--danger" id="logoutBtn">Выйти из аккаунта</button>
+        </main>
+        <nav class="tab-bar" id="tabBar"></nav>
+      </div>
+    </div>
+  </body>
+</html>

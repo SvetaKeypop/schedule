@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Журнал — Электронный журнал</title>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/app.css" />
+    <script src="js/icons.js" defer></script>
+    <script src="js/mock.js" defer></script>
+    <script src="js/shell.js" defer></script>
+    <script src="js/journal.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <div class="phone">
+        <header class="header" id="header"></header>
+        <main class="phone__scroll">
+          <div class="week-bar" id="weekBar"></div>
+          <div class="day-pills" id="dayPills"></div>
+          <div class="section-label">
+            <div class="section-label__title" id="sectionTitle"></div>
+            <div class="section-label__hint" id="sectionHint"></div>
+          </div>
+          <div class="pair-list" id="pairList"></div>
+          <div id="extraSlot"></div>
+        </main>
+        <nav class="tab-bar" id="tabBar"></nav>
+      </div>
+    </div>
+  </body>
+</html>

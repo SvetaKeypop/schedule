@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Электронный журнал</title>
+    <script>
+      (function () {
+        try {
+          var session = JSON.parse(localStorage.getItem("session") || "null");
+          window.location.replace(session ? "journal.html" : "login.html");
+        } catch (e) {
+          window.location.replace("login.html");
+        }
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
